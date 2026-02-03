@@ -2,14 +2,14 @@
     --bg-color: #efefef;
     --blue-color: #3620ff;
     --violet-color: #8400ff;
-    --surface-color: #272a36;
+    --surface-color: #2e334b;
     --primary-color: #6366f1;
     --primary-hover: #4f46e5;
     --text-primary: #272a36;
     --text-light: #efefef;
     --text-secondary: #9ca3af;
-    --accent-gradient: linear-gradient(135deg, var(--blue-color) 0%, var(--violet-color) 100%);
-    --font-main: 'Outfit', sans-serif;
+    --accent-gradient: linear-gradient(45deg, var(--blue-color) 0%, var(--violet-color) 90%);
+    --font-main: 'Roboto', sans-serif;
     --transition-speed: 0.3s;
 }
 
@@ -20,20 +20,20 @@
 }
 
 body {
-    font-family: var(--font-main);
-    background-color: var(--bg-color);
-    background-image: url('assets/main_background_1.png');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    background-repeat: no-repeat;
-    color: var(--text-primary);
-    line-height: 1.6;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  background-image: url('assets/main_background_1.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
 }
 
 .second_img_layer {
@@ -82,8 +82,7 @@ button {
   background-color: rgb(from var(--bg-color) r g b / 50%);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 10px rgb(from var(--surface-color) r g b / 20%);
 }
 
 .header__container {
@@ -127,16 +126,14 @@ button {
 }
 
 .nav {
-    display: flex;
-    gap: 32px;
+  display: flex;
+  gap: 32px;
 }
 
 .nav-link {
   color: var(--text-primary);
   font-weight: 500;
-  transition: color var(--transition-speed);
   font-size: 16px;
-  letter-spacing: -0.05em;
 }
 
 /* Main Content */
@@ -149,7 +146,6 @@ button {
   padding: 60px 60px;
   padding-top: 80px;
   box-sizing: border-box;
-  /*border: 1px solid red;*/
   gap: 80px;
 }
 
@@ -176,12 +172,6 @@ button {
   letter-spacing: -0.03em;
 }
 
-.text-gradient {
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
 .hero-description {
   font-size: 1.10rem;
   margin-bottom: 25px;
@@ -192,25 +182,25 @@ button {
 
 .hero-actions {
   display: flex;
-  gap: 20px;
+  gap: 10px;
   justify-content: center;
 }
 
 /* Buttons */
 .btn {
   position: relative;
-  min-width: 210px;
+  min-width: 180px;
   height: 40px;
   border-radius: 5px;
   box-sizing: border-box;
   color: white;
-  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+  box-shadow: 0 4px 20px var(--surface-color);
   font-weight: 600;
   font-size: 1rem;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding-left: 15px;
+  padding-left: 10px;
   padding-right: 20px;
 }
 
@@ -221,8 +211,8 @@ button {
   top: 50%;
   width: 6px;
   height: 6px;
-  border-top: 2px solid white;
-  border-right: 2px solid white;
+  border-top: 2px solid var(--text-light);
+  border-right: 2px solid var(--text-light);
   transform: translateY(-50%) rotate(45deg);
 }
 
@@ -316,20 +306,17 @@ button {
   gap: 5px;
 }
 
-.feature-text__title {
-  /*width: 100%;*/
-}
-.feature-text__title h5{
+.feature-text__title h4{
   font-weight: 600;
+  font-size: 0.90rem;
   line-height: 1.2rem;
 }
-.feature-text__paragraph {
-  /*width: 100%;*/
-}
+
 .feature-text__paragraph p {
   font-size: 10px;
 }
 
+/* Populars */
 .populars {
   width: 100%;
   display: flex;
@@ -361,7 +348,7 @@ button {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 3px solid rgb(from var(--surface-color) r g b / 20%);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 0 15px rgb(from var(--surface-color) r g b / 50%);
   display: flex;
   flex-direction: row;
   align-items: center;
